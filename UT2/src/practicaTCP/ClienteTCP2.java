@@ -15,7 +15,8 @@ public class ClienteTCP2 {
 				
 		try {
 			Socket clientSocket = new Socket(localhost, puerto);
-			System.out.println("Procedemos ha eviar la informacion: " + mensaje);
+			System.out.println("Procedemos ha enviar la informacion: " + mensaje);
+			
 			OutputStream outputStream = clientSocket.getOutputStream();
 			dataOutputStream = new DataOutputStream(outputStream);
 			dataOutputStream.writeUTF(mensaje);
