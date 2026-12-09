@@ -10,13 +10,8 @@ public class ClienteTCP extends ServerTCP {
 		String lh = "localhost";
 				
 		try {
-			Socket s = new Socket(lh, puerto);
-		} catch (UnknownHostException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		} catch (IOException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
+			Socket sc = new Socket(lh, puerto);
+		} catch (UnknownHostException e) {e.printStackTrace();
+		} catch (IOException e) {e.printStackTrace();}
 	}
 }
