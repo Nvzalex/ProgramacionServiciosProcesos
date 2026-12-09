@@ -12,9 +12,7 @@ public class ServerTCP {
 			Socket cliente = ss.accept();
 			System.out.println("Conexion realizada " + cliente.getInetAddress()
 			+ "puerto: " + cliente);
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+		} catch (IOException e) {e.printStackTrace();}
 
 	}
 }
