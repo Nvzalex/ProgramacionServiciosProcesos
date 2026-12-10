@@ -29,7 +29,6 @@ public class ServerTCP2 {
 			inputStream.close();
 			cliente.close();
 			serverSocket.close();
-			} catch (IOException e) {e.printStackTrace();}
-
+		} catch (IOException e) {e.printStackTrace();}
 	}
 }
