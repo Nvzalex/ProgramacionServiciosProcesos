@@ -13,6 +13,5 @@ public class ServerTCPEjemplo {
 			System.out.println("Conexion realizada " + cliente.getInetAddress()
 			+ "puerto: " + cliente);
 		} catch (IOException e) {e.printStackTrace();}
-
 	}
 }
