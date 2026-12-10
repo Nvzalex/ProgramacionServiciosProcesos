@@ -14,18 +14,19 @@ public class ClienteTCPObjeto {
 
 				
 		try {
-			Socket clientSocket = new Socket(localhost, puerto);
+			Socket clienteSocket = new Socket(localhost, puerto);
 			System.out.println("Procedemos ha eviar la informacion: " + mensaje);
 			
 			/*OutputStream outputStream = clientSocket.getOutputStream();
 			dataOutputStream = new DataOutputStream(outputStream);
 			dataOutputStream.writeUTF(mensaje);*/
 			
-			ObjectInputStream inObjeto = new;
-			ObjectInputStream(clientSocket.getInputStream());
+			inputStream = clienteSocket.getInputStream();
+			ObjectInputStream inObjeto = new ObjectInputStream(inputStream);
+			ObjectInputStream(clienteSocket.getInputStream());
 			
 			dataOutputStream.close();
-			clientSocket.close();
+			clienteSocket.close();
 		} catch (UnknownHostException e) {e.printStackTrace();
 		} catch (IOException e) {e.printStackTrace();}
 	}

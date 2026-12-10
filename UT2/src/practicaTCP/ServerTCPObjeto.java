@@ -22,18 +22,12 @@ public class ServerTCPObjeto {
 			System.out.println("Mensaje cliente: " + mensaje);*/
 			
 			outputStream = cliente.getOutputStream();
-			
 			ObjectOutputStream outObjeto = new ObjectOutputStream(outputStream); 
-			
-			
-			
 			ObjectOutputStream(serverSocket.getOutputStream());
 			
-
 			inputStream.close();
 			cliente.close();
 			serverSocket.close();
-			} catch (IOException e) {e.printStackTrace();}
-
+		} catch (IOException e) {e.printStackTrace();}
 	}
 }
