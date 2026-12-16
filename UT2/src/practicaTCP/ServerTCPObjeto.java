@@ -9,21 +9,18 @@ public class ServerTCPObjeto {
 		OutputStream outputStream = null;
 		InputStream inputStream = null;
 		String mensaje = "";
-		Persona persona = "null";
+		Persona persona = null;
 		
 		try {
 			ServerSocket serverSocket = new ServerSocket(puerto);
 			Socket cliente = serverSocket.accept();
 			System.out.println("Conexion realizada " + cliente.getInetAddress()+ "puerto: " + cliente);
 			
-			/*inputStream = cliente.getInputStream();
-			dataInputStream = new DataInputStream(inputStream);
-			mensaje = dataInputStream.readUTF();
-			System.out.println("Mensaje cliente: " + mensaje);*/
-			
 			outputStream = cliente.getOutputStream();
 			ObjectOutputStream outObjeto = new ObjectOutputStream(outputStream); 
-			ObjectOutputStream(serverSocket.getOutputStream());
+			
+			persona = new Persona ("Alex",67);
+			outObjeto.writeObject(persona);
 			
 			inputStream.close();
 			cliente.close();

@@ -8,26 +8,24 @@ public class ClienteTCPObjeto {
 
 		int puerto = 6000;
 		String localhost = "localhost", mensaje = "¿Cual es el sentido de la vida, del universo y todo lo demas?";
-		DataOutputStream dataOutputStream = null;
-		DataInputStream dataInputStream = null;
 		InputStream inputStream = null;
-
+		Persona persona1 = null;
 				
 		try {
 			Socket clienteSocket = new Socket(localhost, puerto);
 			System.out.println("Procedemos ha eviar la informacion: " + mensaje);
-			
-			/*OutputStream outputStream = clientSocket.getOutputStream();
-			dataOutputStream = new DataOutputStream(outputStream);
-			dataOutputStream.writeUTF(mensaje);*/
-			
+
 			inputStream = clienteSocket.getInputStream();
 			ObjectInputStream inObjeto = new ObjectInputStream(inputStream);
-			ObjectInputStream(clienteSocket.getInputStream());
+
+			persona1 = (Persona) inObjeto.readObject();
 			
-			dataOutputStream.close();
+			System.out.println("Persona 1 Nombre: " + persona1.getNombre() + ", Edad: " + persona1.getEdad());
+			
+			inObjeto.close();
 			clienteSocket.close();
 		} catch (UnknownHostException e) {e.printStackTrace();
+		} catch (ClassNotFoundException e) {e.printStackTrace();
 		} catch (IOException e) {e.printStackTrace();}
 	}
 }
