@@ -7,7 +7,7 @@ public class ClienteTCPObjeto {
 	public static void main(String[] args) {
 
 		int puerto = 6000;
-		String localhost = "localhost", mensaje = "¿Cual es el sentido de la vida, del universo y todo lo demas?";
+		String localhost = "localhost", mensaje = "Datos del Usuario";
 		InputStream inputStream = null;
 		Persona persona1 = null;
 				
